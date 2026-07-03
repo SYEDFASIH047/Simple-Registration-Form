@@ -1,2 +1,2 @@
-# Simple-Registration-Form
-This is a simple registration form, having functionalities  of Html, CSS and JavaScript.
+# job-Registration-Form
+This is a job placement registration form, having functionalities  of Html, CSS and JavaScript.
